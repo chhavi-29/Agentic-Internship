@@ -1,0 +1,7 @@
+pymupdf
+pdf2image
+pytesseract
+reportlab
+pandas
+pillow
+tqdm
